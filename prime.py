@@ -104,9 +104,9 @@ print("total",balance)
 #     balance+= eaten
 #     count+= 1
 
-# print("total", balance)
-# i = 5
-# mul = 3
-# while mul>=1:
-#     if mul *i ==0:
-#         print("prime")
+print("total", balance)
+i = 5
+mul = 3
+while mul>=1:
+    if mul *i ==0:
+        print("prime")
