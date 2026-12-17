@@ -14,19 +14,19 @@ for row in range(1,6):
 #         print(6-col, end = ' ')
 #     print()
 
-for row in range(1,6):
-    for col in range(1,6-row):
-        print("", end = ' ')
-    for col in range(1,row+1):    
-        print(6-col,end = ' ')    
-    print()
-
 # for row in range(1,6):
 #     for col in range(1,6-row):
-#         print(end = ' ')
-#     for num in range(1,row+1):
-#         print(num,end =' ')
+#         print("", end = ' ')
+#     for col in range(1,row+1):    
+#         print(6-col,end = ' ')    
 #     print()
+
+for row in range(1,6):
+    for col in range(1,6-row):
+        print(end = ' ')
+    for num in range(1,row+1):
+        print(num,end =' ')
+    print()
 for row in range(1,6):
     for col in range(1,row+1):
         print(end = " ")
