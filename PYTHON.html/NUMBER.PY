@@ -14,14 +14,14 @@ while NO <=5:
 
 # EX: 02
 
-n = 0
-i = 1
-# while n <= 5:
-#     n = n + 15
-#     i = i * 25
-#     print(n, i)
-#     if(n == 5 and i == 5):
-#      print(n + 40)
+# n = 0
+# i = 1
+# # while n <= 5:
+# #     n = n + 15
+# #     i = i * 25
+# #     print(n, i)
+# #     if(n == 5 and i == 5):
+# #      print(n + 40)
 
 # EX: 03
 
